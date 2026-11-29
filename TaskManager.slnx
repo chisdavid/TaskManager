@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TaskManager.API/TaskManager.API.csproj" />
+  <Project Path="TaskManager.AppHost/TaskManager.AppHost.csproj" />
+  <Project Path="TaskManager.Devices/TaskManager.Devices.csproj" />
+  <Project Path="TaskManager.ServiceDefaults/TaskManager.ServiceDefaults.csproj" />
+  <Project Path="TaskManager.Users/TaskManager.Users.csproj" />
+</Solution>
